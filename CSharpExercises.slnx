@@ -4,4 +4,5 @@
   <Project Path="Ex03_JaggedArrays/Ex03_JaggedArrays.csproj" Id="141cdda9-745d-4891-873b-432bbbff7f02" />
   <Project Path="Ex04_Delegates/Ex04_Delegates.csproj" Id="66664af7-f8b2-4e2a-a5dd-43dc1af21708" />
   <Project Path="Ex05_Auction/Ex05_Auction.csproj" Id="3f697560-e96d-4c24-b86c-2f2076aad998" />
+  <Project Path="Ex06_StructAndClass/Ex06_StructAndClass.csproj" Id="983d621a-a220-4456-96bc-dd04074f01ef" />
 </Solution>
